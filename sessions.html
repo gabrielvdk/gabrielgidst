@@ -290,7 +290,7 @@
     }
     .combi h3 { font-size: 1.15rem; font-weight: 700; line-height: 1.35; margin-bottom: .3rem; }
     .combi p { color: #d2d2d2; }
-    .advies { display: grid; grid-template-columns: 2fr 3fr; gap: 1.6rem 3rem; align-items: center; }
+    .advies { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.6rem; align-items: center; }
     .advies img { display: block; width: 100%; height: auto; border-radius: var(--hoek, 4px); }
     .advies p + p { margin-top: 1.2rem; }
     .advies p { font-size: 1.05rem; }
@@ -336,9 +336,10 @@
     .baan img { display: block; max-width: 80%; height: auto; filter: grayscale(1); opacity: .75; }
     @keyframes draai { to { transform: translateX(-50%); } }
 
-    .fotos { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 1rem; margin-bottom: 1.6rem; }
+    /* zelfde tussenruimte als .grid: de grote foto is precies even breed als een kaart */
+    .fotos { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.6rem; margin-bottom: 1.6rem; }
     .fotos img { display: block; width: 100%; height: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--hoek, 4px); }
-    .fotos img:first-child { grid-row: span 2; }
+    .fotos img:first-child { grid-column: span 2; grid-row: span 2; }
 
     /* ---------- CONTACT ---------- */
     .contact {
