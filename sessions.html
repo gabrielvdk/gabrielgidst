@@ -459,6 +459,16 @@
     .contact .linkedin-btn { background: var(--accent); }
     .contact .linkedin-btn:hover { background: var(--ink); }
     .back-link:hover, .footer-links a:hover { color: var(--accent); }
+    .adiso {
+      display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.6rem; align-items: center;
+      padding: 2.2rem 2.1rem; color: var(--ink); text-decoration: none;
+      background: var(--paper-deep); border: 1px solid var(--line); border-radius: var(--hoek);
+      transition: border-color .25s ease;
+    }
+    .adiso:hover { border-color: var(--accent); }
+    .adiso .meer { display: inline-block; margin-top: 1rem; font-weight: 700; color: var(--accent); }
+    .apps { display: grid; grid-template-columns: repeat(3, 72px); gap: 1.1rem; justify-content: center; }
+    .apps img { display: block; width: 72px; height: 72px; border-radius: 16px; }
     .contact h2 { text-wrap: balance; }
     .knoppen { display: flex; flex-wrap: wrap; gap: .9rem; justify-content: center; }
     .contact .mail-btn { background: var(--oranje); color: #fff; }
@@ -470,6 +480,7 @@
     .start .cta { background: var(--oranje); color: #fff; }
     .start .cta + .cta { background: transparent; color: #fff; box-shadow: inset 0 0 0 2px #fff; }
     .start .cta:hover { background: #fff; color: var(--accent); }
+    @media (max-width: 680px) { .adiso { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
@@ -737,6 +748,32 @@
             </ul>
           </div>
         </div>
+      </section>
+
+      <!-- ================= ADISO ================= -->
+      <section class="section">
+        <div class="section-label">
+          <h2>Ik bouw zelf ook</h2>
+        </div>
+        <a class="adiso" href="https://adiso.nl/" target="_blank" rel="noopener">
+          <div>
+            <p>
+              Onder de naam Adiso maak ik apps, van een boodschappenplanner tot
+              een dartscorebord. Zo blijf ik mijn kennis ontwikkelen en ontdek ik
+              wat er allemaal mogelijk is. Wat ik daar leer, neem ik mee naar
+              mijn keynotes en workshops.
+            </p>
+            <span class="meer">Bekijk mijn apps op adiso.nl &rarr;</span>
+          </div>
+          <div class="apps" aria-hidden="true">
+            <img src="media/app-notetoself.png" alt="" width="120" height="120" loading="lazy">
+            <img src="media/app-plantoshop.png" alt="" width="120" height="120" loading="lazy">
+            <img src="media/app-drivetolog.svg" alt="" width="120" height="120" loading="lazy">
+            <img src="media/app-notebynote.svg" alt="" width="120" height="120" loading="lazy">
+            <img src="media/app-throwtozero.svg" alt="" width="120" height="120" loading="lazy">
+            <img src="media/app-rolltogoal.svg" alt="" width="120" height="120" loading="lazy">
+          </div>
+        </a>
       </section>
 
       <!-- ================= MAATWERK & CONTACT ================= -->
